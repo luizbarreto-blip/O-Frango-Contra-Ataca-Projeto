@@ -6,7 +6,7 @@ public class Frango extends Personagem {
     private static final int DANO_NORMAL = 15;
     private static final int DANO_ESPECIAL = 30;
     private static final int CUSTO_ESPECIAL = 30;
-    private static final int CURA_KIT = 30;
+    private static final int CURA_KIT = 35;
 
     private int energia;
     private boolean kitDisponivel;
