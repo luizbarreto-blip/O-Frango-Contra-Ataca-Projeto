@@ -28,7 +28,7 @@ public class Jogo {
         System.out.println("==============================");
 
         System.out.println(
-            "Um frango congelado decidiu escapar!"
+            "Você é um frango congelado que decidiu escapar do mercado, e para isso você precisa enfrentar muitos inimigos!"
         );
 
         System.out.print(
