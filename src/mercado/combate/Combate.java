@@ -69,7 +69,7 @@ public class Combate {
         if (frango.estaVivo()) {
             System.out.println("\nVocê derrotou " + inimigo.getNome() + "!");
             frango.ganharEnergia(15);
-            System.out.println("Você ganhou 10 pontos de energia!");
+            System.out.println("Você ganhou 15 pontos de energia!");
 
             return true;
         }
